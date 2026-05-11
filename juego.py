@@ -32,3 +32,17 @@ oceano[4][0] = 1
 
 print("¡Océano generado y flota desplegada!")
 dibujar_mapa(oceano) # Mostramos el radar inicial
+# 3. Sistema de ataque
+fila = int(input("\nIngresa la Fila para atacar (0-4): "))
+columna = int(input("Ingresa la Columna para atacar (0-4): "))
+
+# Búsqueda y Modificación
+if oceano[fila][columna] == 1:
+    print("¡IMPACTO CRÍTICO! Hundiste un barco.")
+    oceano[fila][columna] = 8 
+else:
+    print("Fallaste. Solo le diste al agua.")
+    oceano[fila][columna] = 9 
+
+# Mostramos el resultado del ataque
+dibujar_mapa(oceano)
