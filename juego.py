@@ -15,3 +15,20 @@ def dibujar_mapa(mapa):
                 simbolo = "~"
             print(f"{simbolo} ", end="")
         print() 
+        
+# 1. Declarar la matriz de 5x5 llena de ceros
+oceano = [
+    [0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0]
+]
+
+# 2. Posicionar 3 barcos manualmente
+oceano[1][2] = 1
+oceano[3][4] = 1
+oceano[4][0] = 1
+
+print("¡Océano generado y flota desplegada!")
+dibujar_mapa(oceano) # Mostramos el radar inicial
